@@ -8,7 +8,7 @@
 # uv comes from its own published image so the version here, the one in
 # .github/actions/install-uv and the one developers run locally stay in step.
 # A named stage, not COPY --from=<image>: Dependabot only reads FROM lines.
-FROM ghcr.io/astral-sh/uv:0.13.7@sha256:96f40d3904aad8d0bd010539001d36c8e2188b981e1334471a90c4a1d93bb490 AS uv
+FROM ghcr.io/astral-sh/uv:0.13.14@sha256:c27ad011934a5ce853963fef628d402706dac38f6621bf9ccdae416e8fb225e8 AS uv
 
 # Node for pyright. Without one on PATH, pyright installs it through nodeenv, which
 # takes the newest entry in Node's index, and a 27.0.0 alpha crashes it. No wheel
